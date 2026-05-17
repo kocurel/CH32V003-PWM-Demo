@@ -18,6 +18,18 @@ and PWM duty setting.
 - **main.c** - the entrypoint, handles GPIO initialization, AFIO remapping
 and the bouncing wave algorithm.
 
+
+### The pinout 
+
+LED 1 - C5
+
+LED 2 - C2
+
+LED 3 - D2
+
+LED 4 - C1
+
+
 ## Build guide (on linux)
 
 1. Clone the repository.

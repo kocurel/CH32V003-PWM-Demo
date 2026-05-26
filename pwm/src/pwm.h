@@ -2,7 +2,7 @@
 
 #define ARPE_OFFSET 7
 
-void pwm_InitTimer( uint16_t prescaler, uint16_t period )
+void pwm_init_timer( uint16_t prescaler, uint16_t period )
 {
 	// Enable Timer 2 peripheral clock
 	RCC->APB1PCENR |= 1;

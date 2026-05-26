@@ -21,7 +21,7 @@ int main()
 {
 	SystemInit();
 
-	pwm_InitTimer( 16, 4800 );
+	pwm_init_timer( 16, 4800 );
 
 	pwm_init_ch1();
 	pwm_init_ch2();

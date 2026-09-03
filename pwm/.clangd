@@ -1,2 +1,4 @@
 CompileFlags:
   Remove: [-fno-tree-loop-distribute-patterns]
+  Add:
+    - --target=riscv32
